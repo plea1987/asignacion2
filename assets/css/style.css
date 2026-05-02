@@ -1,0 +1,39 @@
+
+
+header{
+   background-image: url("../img/logo.png");
+  
+    font-family: Arial;
+    color: black;
+  background-color: gray;
+    padding: 5px;
+}
+
+main {
+   
+    background-color: black;
+   
+    color: white;
+    font-size: medium;
+    border: 1px solid blue;
+
+    
+
+}
+
+
+img{
+    margin-left: 1cm;
+height: 100px;
+    width: 100px;
+    border-radius: 20%;
+    padding: 10px;
+    margin-right: 1px;
+}
+
+
+footer {
+    text-align: center;
+    background-color: grey;
+}
+
